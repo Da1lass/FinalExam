@@ -8,8 +8,8 @@
 //Question8();
 //Question9();
 //Question10();
-Question11();
-//Question12();
+//Question11();
+Question12();
 //Question13();
 //Question14();
 //Question15();
@@ -161,15 +161,18 @@ static void Question11()
         System.Console.WriteLine(star.PadRight(i, '*')); }
 }
 
-// static void Question12()
-// {
-    
-// }
+static void Question12()
+{
+    System.Console.Write("Temperature in Celscius: ");
+    double celsiusTemp = Convert.ToDouble(System.Console.ReadLine());
+    double fahrenheitTemp = CelsiusToFahrenheit(celsiusTemp);
+    System.Console.WriteLine($"{celsiusTemp} Celsius is {Math.Round(fahrenheitTemp, 1)} Fahrenheit.");
+}
 
-// static double CelsiusToFahrenheit()
-// {
-    
-// }
+static double CelsiusToFahrenheit(double temperature)
+{
+    return ((temperature * 9)/5)+32;
+}
 
 // static void Question13()
 // {
