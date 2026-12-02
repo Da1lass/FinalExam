@@ -6,9 +6,9 @@
 //Question6();
 //Question7();
 //Question8();
-Question9();
+//Question9();
 //Question10();
-//Question11();
+Question11();
 //Question12();
 //Question13();
 //Question14();
@@ -135,15 +135,26 @@ static void Question9()
     System.Console.WriteLine($"The sum of the numbers from 1 to {positiveNumber} is {sumOfNumbers}");
 }
 
-// static void Question10()
-// {
+static void Question10()
+{
     
-// }
+    char loopGoAgain = 'y';
+    double number;
+    do
+    {
+        System.Console.Write("Enter a number: ");
+        number = Convert.ToDouble(System.Console.ReadLine());
+        System.Console.WriteLine($"{number} doubled is {number*2}");
+        System.Console.Write("Go again? (y/n) ");
+        loopGoAgain = Convert.ToChar(System.Console.ReadLine()!);
+    } while (Char.ToLower(loopGoAgain).Equals('y'));
+    System.Console.WriteLine("Goodbye!");
+}
 
-// static void Question11()
-// {
+static void Question11()
+{
     
-// }
+}
 
 // static void Question12()
 // {
