@@ -9,8 +9,8 @@
 //Question9();
 //Question10();
 //Question11();
-Question12();
-//Question13();
+//Question12();
+Question13();
 //Question14();
 //Question15();
 
@@ -174,17 +174,27 @@ static double CelsiusToFahrenheit(double temperature)
     return ((temperature * 9)/5)+32;
 }
 
-// static void Question13()
-// {
-    
-// }
+static void Question13()
+{
+    int[] numbers = new int[5];
+    for (int i = 0; i <= numbers.Length-1; i++)
+    {
+        System.Console.Write($"Enter number {i+1}: ");
+        numbers[i] = Convert.ToInt32(System.Console.ReadLine());
+    }
+    System.Console.WriteLine("In reverse order:");
+    for (int i = numbers.Length-1; i >= 0; i--)
+    {
+        System.Console.WriteLine(numbers[i]);
+    }
+}
 
 // static void Question14()
 // {
-    
+
 // }
 
 // static void Question15()
 // {
-    
+
 // }
