@@ -1,63 +1,118 @@
-﻿
+﻿Question1();
+Question2();
+Question3();
+Question4();
+//Question5();
+//Question6();
+//Question7();
+//Question8();
+//Question9();
+//Question10();
+//Question11();
+//Question12();
+//Question13();
+//Question14();
+//Question15();
+
 static void Question1() //question one
 {
     System.Console.WriteLine("Welcome to CSCI1250!");
     System.Console.WriteLine("My motto is \"Practice makes progress\"");
     System.Console.WriteLine("Time to write some code.");
 }
+
 static void Question2()
 {
-    
+    string itemName = "Notebook";
+    int quanitity = 3;
+    double price =2.49;
+    bool inStock = true;
+
+    System.Console.WriteLine($"Item: {itemName}");
+    System.Console.WriteLine($"Quantity: {quanitity}");
+    System.Console.WriteLine($"Price: {price}");
+    System.Console.WriteLine($"In stock: {inStock}");
 }
+
 static void Question3()
 {
-    
+    System.Console.Write("What is your name? ");
+    string name = System.Console.ReadLine()!;
+    System.Console.Write("How old are you? ");
+    int age = Convert.ToInt32(System.Console.ReadLine());
+    System.Console.WriteLine($"Hello {name}! Next year you will be {age+1}");
+
 }
+
 static void Question4()
 {
-    
+    System.Console.Write("First whole number: ");
+    int wholeNumber1 = Convert.ToInt32(System.Console.ReadLine());
+    System.Console.Write("Second whole number: ");
+    int wholeNumber2 = Convert.ToInt32(System.Console.ReadLine());
+    System.Console.WriteLine($"{wholeNumber1} + {wholeNumber2} = {wholeNumber1+wholeNumber2}");
+    System.Console.WriteLine($"{wholeNumber1} - {wholeNumber2} = {wholeNumber1-wholeNumber2}");
+    System.Console.WriteLine($"{wholeNumber1} * {wholeNumber2} = {wholeNumber1*wholeNumber2}");
+    System.Console.WriteLine($"{wholeNumber1} / {wholeNumber2} = {wholeNumber1/wholeNumber2}");
+    System.Console.WriteLine($"{wholeNumber1} % {wholeNumber2} = {wholeNumber1%wholeNumber2}");
 }
-static void Question5()
-{
+
+// static void Question5()
+// {
     
-}
-static void Question6()
-{
+// }
+
+// static void Question6()
+// {
     
-}
-static void Question7()
-{
+// }
+
+// static void Question7()
+// {
     
-}
-static void Question8()
-{
+// }
+
+// static void Question8()
+// {
     
-}
-static void Question9()
-{
+// }
+
+// static void Question9()
+// {
     
-}
-static void Question10()
-{
+// }
+
+// static void Question10()
+// {
     
-}
-static void Question11()
-{
+// }
+
+// static void Question11()
+// {
     
-}
-static void Question12()
-{
+// }
+
+// static void Question12()
+// {
     
-}
-static void Question13()
-{
+// }
+
+// static double CelsiusToFahrenheit()
+// {
     
-}
-static void Question14()
-{
+// }
+
+// static void Question13()
+// {
     
-}
-static void Question15()
-{
+// }
+
+// static void Question14()
+// {
     
-}
+// }
+
+// static void Question15()
+// {
+    
+// }
