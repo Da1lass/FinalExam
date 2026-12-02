@@ -1,9 +1,9 @@
-﻿Question1();
-Question2();
-Question3();
-Question4();
-//Question5();
-//Question6();
+﻿// Question1();
+// Question2();
+// Question3();
+// Question4();
+// Question5();
+Question6();
 //Question7();
 //Question8();
 //Question9();
@@ -57,15 +57,17 @@ static void Question4()
     System.Console.WriteLine($"{wholeNumber1} % {wholeNumber2} = {wholeNumber1%wholeNumber2}");
 }
 
-// static void Question5()
-// {
-    
-// }
+static void Question5()
+{
+    System.Console.Write("Radius of the circle: ");
+    double radius = Convert.ToDouble(System.Console.ReadLine());
+    System.Console.WriteLine($"Area: {Math.Round(Math.PI * Math.Pow(radius, 2), 2)}");
+}
 
-// static void Question6()
-// {
+static void Question6()
+{
     
-// }
+}
 
 // static void Question7()
 // {
