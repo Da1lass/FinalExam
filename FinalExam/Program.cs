@@ -153,7 +153,12 @@ static void Question10()
 
 static void Question11()
 {
-    
+    System.Console.Write("How many rows? ");
+    int rows = Convert.ToInt32(System.Console.ReadLine());
+    string star = "*";
+    for (int i = 0; i <= rows; i++)
+    {
+        System.Console.WriteLine(star.PadRight(i, '*')); }
 }
 
 // static void Question12()
