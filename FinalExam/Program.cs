@@ -1,4 +1,6 @@
-﻿// Question1();
+﻿using System.IO;
+
+// Question1();
 // Question2();
 // Question3();
 // Question4();
@@ -11,8 +13,8 @@
 //Question11();
 //Question12();
 //Question13();
-Question14();
-//Question15();
+//Question14();
+Question15();
 
 static void Question1() //question one
 {
@@ -199,7 +201,17 @@ static void Question14()
     System.Console.WriteLine($"Last letter: {word.Substring(word.Length-1)}");
 }
 
-// static void Question15()
-// {
-
-// }
+static void Question15()
+{
+    string projectFolder = Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "..", "..", ".."));
+    Directory.SetCurrentDirectory(projectFolder);
+    const string FOODS = "foods.txt";
+    string[] foods = new string[3];
+    for (int i = 0; i <= foods.Length-1; i++)
+    {
+        System.Console.Write($"Favorite food {i+1}: ");
+        foods[i] = System.Console.ReadLine()!;
+    }
+    File.AppendAllLines(FOODS, foods);
+    Console.WriteLine(File.ReadAllText(FOODS));
+}
