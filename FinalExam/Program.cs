@@ -3,8 +3,8 @@
 // Question3();
 // Question4();
 // Question5();
-Question6();
-//Question7();
+//Question6();
+Question7();
 //Question8();
 //Question9();
 //Question10();
@@ -66,13 +66,34 @@ static void Question5()
 
 static void Question6()
 {
-    
+    System.Console.Write("Enter your score: ");
+    int score = Convert.ToInt32(System.Console.ReadLine());
+    if (score >= 90)
+    {
+        System.Console.WriteLine("Your grade is A.");
+    }
+    else if (score < 90 && score >= 80)
+    {
+        System.Console.WriteLine("Your grade is B.");
+    }
+    else if (score < 80 && score >= 70)
+    {
+        System.Console.WriteLine("Your grade is C.");
+    }
+    else if (score < 70 && score >= 60)
+    {
+        System.Console.WriteLine("Your grade is D.");
+    }
+    else //anything between 59 and 0 is failing
+    {
+        System.Console.WriteLine("Your grade is F");
+    }
 }
 
-// static void Question7()
-// {
+static void Question7()
+{
     
-// }
+}
 
 // static void Question8()
 // {
