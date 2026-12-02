@@ -10,8 +10,8 @@
 //Question10();
 //Question11();
 //Question12();
-Question13();
-//Question14();
+//Question13();
+Question14();
 //Question15();
 
 static void Question1() //question one
@@ -189,10 +189,15 @@ static void Question13()
     }
 }
 
-// static void Question14()
-// {
-
-// }
+static void Question14()
+{
+    System.Console.Write("Enter a word: ");
+    string word = System.Console.ReadLine()!;
+    System.Console.WriteLine($"Length: {word.Length}");
+    System.Console.WriteLine($"Uppercase: {word.ToUpper()}");
+    System.Console.WriteLine($"First letter: {word.Substring(0,1)}");
+    System.Console.WriteLine($"Last letter: {word.Substring(word.Length-1)}");
+}
 
 // static void Question15()
 // {
