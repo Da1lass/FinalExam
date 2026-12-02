@@ -4,9 +4,9 @@
 // Question4();
 // Question5();
 //Question6();
-Question7();
+//Question7();
 //Question8();
-//Question9();
+Question9();
 //Question10();
 //Question11();
 //Question12();
@@ -92,18 +92,41 @@ static void Question6()
 
 static void Question7()
 {
-    
+    System.Console.Write("Enter your age: ");
+    int age = Convert.ToInt32(System.Console.ReadLine());
+    if (age > 12 && age < 20)
+    {
+        System.Console.WriteLine("You are a teenager.");
+        System.Console.WriteLine("You pay the regular ticket price.");
+    }
+    else if (age < 13 || age >= 65 )
+    {
+        System.Console.WriteLine("You are not a teenager.");
+        System.Console.WriteLine("You get the discounted ticket price.");
+    }
 }
 
-// static void Question8()
-// {
-    
-// }
+static void Question8()
+{
+    System.Console.Write("Enter the magic word: ");
+    string magicWordSubmission = System.Console.ReadLine()!;
+    int loopCount = 1;
+    if (!magicWordSubmission.ToLower().Equals("please"))
+    {
+        while (!magicWordSubmission.ToLower().Equals("please"))
+        {
+            System.Console.Write("Try again: ");
+            magicWordSubmission = System.Console.ReadLine()!;
+            loopCount++;
+        }
+    }
+    System.Console.WriteLine($"Correct! It took you {loopCount} attempts.");
+}
 
-// static void Question9()
-// {
+static void Question9()
+{
     
-// }
+}
 
 // static void Question10()
 // {
