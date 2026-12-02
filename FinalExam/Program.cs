@@ -125,7 +125,14 @@ static void Question8()
 
 static void Question9()
 {
-    
+    System.Console.Write("Enter a positive whole number: ");
+    int positiveNumber = Convert.ToInt32(System.Console.ReadLine());
+    int sumOfNumbers = 0;
+    for (int i = 0; i <= positiveNumber; i++)
+    {
+        sumOfNumbers += i;
+    }
+    System.Console.WriteLine($"The sum of the numbers from 1 to {positiveNumber} is {sumOfNumbers}");
 }
 
 // static void Question10()
